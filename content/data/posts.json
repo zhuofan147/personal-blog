@@ -1,0 +1,11 @@
+[
+  {
+    "id": "welcome-to-the-journal",
+    "title": "Welcome to the Journal",
+    "excerpt": "A polished starter post showing rich text, image embeds, and a dark editorial layout.",
+    "coverImage": "",
+    "content": "<h2>A calm place to write</h2><p>This starter blog is wired for local creation, editing, media uploads, and clean reading. Open the editor to replace this post with your own writing.</p><p><strong>Tip:</strong> drag an image or video into the editor, or paste an image from your clipboard.</p><ul><li>Headings, lists, links, bold, and italic text</li><li>Images inserted directly into the post body</li><li>Videos uploaded locally with playback previews</li></ul>",
+    "createdAt": "2026-06-12T00:00:00.000Z",
+    "updatedAt": "2026-06-12T00:00:00.000Z"
+  }
+]
